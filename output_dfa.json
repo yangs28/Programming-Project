@@ -8,10 +8,7 @@
         "1"
     ],
     "start_state": "q0",
-    "accept_states": [
-        "q0",
-        "q1"
-    ],
+    "accept_states": [],
     "transitions": {
         "q0": {
             "0": "q0",

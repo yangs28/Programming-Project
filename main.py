@@ -143,7 +143,7 @@ def validate(data):
     if not valid_transitions:
         return False
 
-    #if all checks pass, return True. Otherwalse, false
+    #if all checks pass, return True. Otherwise, false
     if (all_data_present
     and data_correct
     and valid_start_state
